@@ -1,169 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="M.S. Classes, Adarsh Nagar, Jabalpur — coaching for Classes 1–10 and Classes 11–12 Physics, Mathematics and Applied Mathematics.">
-<title>M.S. Classes | Learn • Practice • Achieve</title>
-<style>
-:root{--navy:#10294b;--navy2:#173d6b;--blue:#3b82c4;--pale:#edf4fb;--ink:#172337;--muted:#627086;--white:#fff;--line:#dce5ef;--gold:#e7b85c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:900;color:var(--navy);letter-spacing:.4px}
-.logo{width:43px;height:43px;border-radius:13px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:900;font-size:17px}
-.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700}
-nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:650;color:#33445b}
-nav a:hover{color:var(--blue)}.menu{display:none;border:0;background:var(--pale);padding:10px 13px;border-radius:9px;font-size:20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:var(--navy);color:white;font-weight:750;border:1px solid var(--navy);cursor:pointer;transition:.2s}
-.btn:hover{background:var(--navy2);transform:translateY(-1px)}.btn.light{background:white;color:var(--navy);border-color:#cbd8e7}.btn.gold{background:var(--gold);border-color:var(--gold);color:#172337}
-.hero{background:linear-gradient(120deg,#10294b 0%,#173d6b 65%,#24578a 100%);color:white;padding:92px 0 86px;overflow:hidden;position:relative}
-.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-160px;box-shadow:0 0 0 45px #ffffff09,0 0 0 90px #ffffff06}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;position:relative;z-index:1}
-.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2.5px;color:#c9ddf2;font-weight:800}
-h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-1.5px;margin:16px 0}
-.hero p{font-size:18px;color:#e1ebf6;max-width:610px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:27px;backdrop-filter:blur(8px)}
-.hero-card h3{margin:0 0 15px;font-size:18px}.quick{display:flex;gap:13px;padding:13px 0;border-top:1px solid #ffffff28;align-items:center}.quick b{font-size:14px}.quick span{font-size:12px;color:#d5e2f0;display:block}
-section{padding:76px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.kicker{color:var(--blue);font-weight:850;text-transform:uppercase;letter-spacing:2px;font-size:11px}.section-head h2{font-size:clamp(29px,4vw,40px);line-height:1.15;color:var(--navy);margin:9px 0}.section-head p{color:var(--muted);margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:17px;padding:24px;background:white;box-shadow:0 8px 26px #142b4610}.card h3{color:var(--navy);margin:9px 0}.card p,.card li{color:var(--muted);font-size:14px}.icon{width:43px;height:43px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:21px}
-.course-card{position:relative;overflow:hidden}.course-card:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:var(--blue)}
-.course-card ul{padding-left:18px;margin-bottom:0}.soft{background:#f5f8fc}.features{grid-template-columns:repeat(4,1fr)}
-.results{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.result{background:white;border:1px solid var(--line);padding:20px;border-radius:15px;text-align:center}.score{font-size:30px;font-weight:900;color:var(--blue)}.result b{display:block;color:var(--navy)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.panel{background:var(--navy);color:white;padding:34px;border-radius:22px}.panel h2{font-size:32px;line-height:1.2}.panel p{color:#d9e5f1}.checklist{list-style:none;padding:0}.checklist li{padding:8px 0;color:#e4edf7}.checklist li:before{content:"✓";color:var(--gold);font-weight:900;margin-right:10px}
-.formbox{max-width:760px;margin:auto;background:white;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 12px 35px #142b4610}
-form{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-size:13px;font-weight:750;color:#35445a}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #ccd8e5;border-radius:9px;font:inherit;margin-top:6px;background:white}textarea{min-height:105px;resize:vertical}.full{grid-column:1/-1}.hint{font-size:12px;color:var(--muted)}
-.portal{background:linear-gradient(135deg,#edf4fb,#f9fbfd)}.portal-box{max-width:820px;margin:auto;background:white;border:1px solid var(--line);border-radius:20px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
-.portal-box h3{color:var(--navy);font-size:24px;margin:0 0 8px}.portal-box p{color:var(--muted);font-size:14px}
-footer{background:#0b1e37;color:white;padding:48px 0 20px}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footgrid p,.footgrid a{color:#c5d2e1;font-size:14px}.footgrid h3{font-size:15px}.copyright{border-top:1px solid #ffffff22;margin-top:30px;padding-top:18px;color:#9fb0c4;font-size:12px}
-.wa{position:fixed;right:20px;bottom:20px;z-index:9;background:#168c54;color:white;border-radius:50px;padding:13px 17px;font-weight:800;box-shadow:0 8px 24px #0003}
-.notice{font-size:12px;color:var(--muted);margin-top:12px}
-@media(max-width:850px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.menu{display:block}.nav.open nav{display:flex}.nav>.btn{display:none}.hero-grid,.split,.portal-box{grid-template-columns:1fr}.hero{padding:65px 0}.grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){section{padding:57px 0}.grid,.results,.features{grid-template-columns:1fr}.hero-card{padding:20px}form{grid-template-columns:1fr}.full{grid-column:auto}.formbox{padding:20px}.footgrid{grid-template-columns:1fr}.hero p{font-size:16px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1d3a">
+  <title>M.S. Classes | Learn with Confidence</title>
+  <meta name="description" content="M.S. Classes, Adarsh Nagar, Jabalpur — coaching for Classes 1–10 and 11–12 Physics, Maths and Applied Maths.">
+  <style>
+    :root{--navy:#0b1d3a;--blue:#153d70;--gold:#f2bd58;--ink:#17243a;--muted:#65738a;--pale:#f3f6fb;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(11,29,58,.97);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 5px 24px #07152b22}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:900;font-size:1.25rem;letter-spacing:.3px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:.93rem}nav a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid #ffffff66;color:white;padding:7px 11px;border-radius:8px}
+    .hero{background:radial-gradient(circle at 80% 20%,#28558a 0,transparent 35%),linear-gradient(125deg,#08172e,#12345f);color:white;padding:88px 0 82px}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .8fr;gap:45px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.08;margin:12px 0 20px;letter-spacing:-1.5px}
+    .hero p{color:#d9e4f4;font-size:1.1rem;max-width:610px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;padding:12px 20px;border-radius:10px;font-weight:800;border:1px solid transparent;cursor:pointer}
+    .primary{background:var(--gold);color:#17243a}.outline{border-color:#ffffff88;color:#fff}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff2c;padding:26px;border-radius:20px;backdrop-filter:blur(6px)}
+    .hero-card h3{margin:0 0 14px;color:var(--gold)}.hero-card p{font-size:.98rem;margin:8px 0}
+    section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+    .section-head h2{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin:8px 0;color:var(--navy)}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:25px;border:1px solid #e3e9f2;border-radius:16px;background:white;box-shadow:0 10px 30px #10294a0b}
+    .card .symbol{width:44px;height:44px;border-radius:12px;background:#eaf1fb;color:var(--blue);display:grid;place-items:center;font-size:1.25rem;font-weight:900}
+    .card h3{margin:14px 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+    .soft{background:var(--pale)}
+    .course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .course{background:#fff;border-radius:16px;padding:24px;border:1px solid #e2e9f2}
+    .course h3{color:var(--navy);margin:0 0 8px}.tag{display:inline-block;background:#eaf1fb;color:#173e70;padding:5px 10px;border-radius:20px;font-size:.78rem;font-weight:800;margin:3px 4px 3px 0}
+    .portal{background:linear-gradient(135deg,#0b1d3a,#173f70);color:#fff;border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .portal h2{font-size:2rem;line-height:1.2;margin:5px 0 12px}.portal p{color:#d8e4f3}
+    .portal-box{background:#fff;color:var(--ink);padding:23px;border-radius:16px}
+    label{display:block;font-size:.88rem;font-weight:700;margin:10px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #ccd6e4;border-radius:9px;font:inherit;background:#fff}
+    .portal-box .btn{width:100%;margin-top:14px;background:var(--gold);color:#17243a}
+    .small{font-size:.82rem;color:var(--muted)}.notice{font-size:.83rem;background:#fff7e7;border-left:3px solid var(--gold);padding:10px 12px;border-radius:7px;color:#57421e}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-panel{padding:26px;border-radius:16px;background:var(--pale)}
+    footer{background:#07152b;color:#d8e1ef;padding:28px 0;text-align:center;font-size:.9rem}
+    .wa{position:fixed;right:18px;bottom:18px;background:#168b55;color:white;padding:12px 17px;border-radius:50px;font-weight:800;box-shadow:0 8px 24px #0003;z-index:12}
+    @media(max-width:760px){.hero-grid,.portal,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.course-grid{grid-template-columns:1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}.menu{display:block}.nav.open nav{display:flex}.hero{padding:65px 0}.hero-card{max-width:500px}}
+  </style>
 </head>
 <body>
 <header>
- <div class="wrap nav" id="nav">
-  <a class="brand" href="#home"><span class="logo">MS</span><span>M.S. CLASSES<small>LEARN • PRACTICE • ACHIEVE</small></span></a>
-  <nav>
-   <a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#results">Results</a><a href="#admission">Admission</a><a href="#student">Student Portal</a><a href="#contact">Contact</a>
-  </nav>
-  <a class="btn" href="#admission">Enquire Now</a><button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Open menu">☰</button>
- </div>
+  <div class="wrap nav" id="nav">
+    <a class="brand" href="#home">M.S. <span>CLASSES</span></a>
+    <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">Menu</button>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a>
+      <a href="#features">Why Us</a><a href="#portal">Student Portal</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
+
 <main>
-<section class="hero" id="home">
- <div class="wrap hero-grid">
-  <div>
-   <div class="eyebrow">A place to learn and grow</div>
-   <h1>Building Strong Concepts.<br>Creating Bright Futures.</h1>
-   <p>Quality education, personal attention and regular practice to help every student move forward with confidence.</p>
-   <div class="hero-actions"><a class="btn gold" href="#courses">Explore Courses</a><a class="btn light" href="#admission">Admission Enquiry</a></div>
-  </div>
-  <div class="hero-card">
-   <h3>Learning at M.S. Classes</h3>
-   <div class="quick"><span>📘</span><div><b>Classes 1st–10th</b><span>Academic support across subjects</span></div></div>
-   <div class="quick"><span>🧪</span><div><b>11th–12th Physics</b><span>Concepts, numericals and practice</span></div></div>
-   <div class="quick"><span>📐</span><div><b>11th–12th Mathematics</b><span>Mathematics and Applied Mathematics</span></div></div>
-   <div class="quick"><span>✍️</span><div><b>Practice & Assessment</b><span>Worksheets, tests and doubt support</span></div></div>
-  </div>
- </div>
-</section>
-<section id="about">
- <div class="wrap split">
-  <div><div class="kicker">About M.S. Classes</div><h2 style="font-size:36px;color:var(--navy);line-height:1.2">Every student deserves the right guidance.</h2>
-   <p style="color:var(--muted)">M.S. Classes is a coaching institute in Adarsh Nagar, Jabalpur, focused on clear concepts, consistent practice and individual attention. Our aim is to make learning structured, supportive and effective.</p>
-   <a class="btn" href="#admission">Talk to Us</a>
-  </div>
-  <div class="panel"><div class="eyebrow">Our approach</div><h2>Learn with clarity. Improve with practice.</h2><ul class="checklist"><li>Concept-focused teaching</li><li>Personal attention and interaction</li><li>Printed notes and practice sheets</li><li>Regular tests and progress review</li><li>Doubt-solving support</li></ul></div>
- </div>
-</section>
-<section class="soft" id="courses">
- <div class="wrap"><div class="section-head"><div class="kicker">Our Courses</div><h2>Academic support for every stage</h2><p>Structured learning support for school students, from foundation classes to senior secondary subjects.</p></div>
-  <div class="grid">
-   <article class="card course-card"><div class="icon">🌱</div><h3>Classes 1st–5th</h3><p>Build strong foundations and confident learning habits.</p><ul><li>All subjects</li><li>Foundation learning</li><li>Regular practice</li></ul></article>
-   <article class="card course-card"><div class="icon">📚</div><h3>Classes 6th–8th</h3><p>Strengthen understanding with guided practice.</p><ul><li>All subjects</li><li>Maths and Science support</li><li>Regular assessments</li></ul></article>
-   <article class="card course-card"><div class="icon">🎯</div><h3>Classes 9th–10th</h3><p>Focused preparation for school and board examinations.</p><ul><li>Mathematics and Science</li><li>English and other subjects</li><li>MP Board and CBSE support</li></ul></article>
-   <article class="card course-card"><div class="icon">⚛️</div><h3>Classes 11th–12th Physics</h3><p>Develop conceptual understanding and numerical skills.</p><ul><li>Physics concepts</li><li>Numerical practice</li><li>Test preparation</li></ul></article>
-   <article class="card course-card"><div class="icon">📐</div><h3>Classes 11th–12th Mathematics</h3><p>Step-by-step learning with regular problem solving.</p><ul><li>Mathematics</li><li>Applied Mathematics</li><li>Practice and revision</li></ul></article>
-   <article class="card course-card"><div class="icon">📝</div><h3>Test & Practice Support</h3><p>Build exam readiness through planned assessment.</p><ul><li>Practice worksheets</li><li>Test papers</li><li>Answer keys and solutions</li></ul></article>
-  </div>
- </div>
-</section>
-<section>
- <div class="wrap"><div class="section-head"><div class="kicker">Why Choose Us</div><h2>Small steps. Strong progress.</h2><p>A supportive learning environment designed around student understanding and improvement.</p></div>
-  <div class="grid features">
-   <div class="card"><div class="icon">👩‍🏫</div><h3>Personal Attention</h3><p>Individual interaction and guidance.</p></div>
-   <div class="card"><div class="icon">📄</div><h3>Printed Notes</h3><p>Organised study material for revision.</p></div>
-   <div class="card"><div class="icon">✏️</div><h3>Daily Practice</h3><p>Practice sheets to strengthen concepts.</p></div>
-   <div class="card"><div class="icon">📊</div><h3>Regular Tests</h3><p>Assess understanding and track progress.</p></div>
-   <div class="card"><div class="icon">👥</div><h3>Limited Seats</h3><p>Focused batches and better interaction.</p></div>
-   <div class="card"><div class="icon">💬</div><h3>Doubt Support</h3><p>Online and offline doubt-solving support.</p></div>
-   <div class="card"><div class="icon">🏆</div><h3>Board Preparation</h3><p>Planned preparation and revision.</p></div>
-   <div class="card"><div class="icon">🤝</div><h3>Supportive Guidance</h3><p>Encouragement for students at every level.</p></div>
-  </div>
- </div>
-</section>
-<section class="soft" id="results">
- <div class="wrap"><div class="section-head"><div class="kicker">Our Students, Our Pride</div><h2>Celebrating student achievements</h2><p>Selected student results shared by M.S. Classes.</p></div>
-  <div class="results">
-   <div class="result"><div class="score">96.6%</div><b>Rishabh</b></div><div class="result"><div class="score">92.6%</div><b>Deeva</b></div><div class="result"><div class="score">92.4%</div><b>Rashi</b></div>
-   <div class="result"><div class="score">90.5%</div><b>Megha</b></div><div class="result"><div class="score">88.3%</div><b>Suryansh</b></div><div class="result"><div class="score">83%</div><b>Vanshika</b></div>
-  </div><p class="notice" style="text-align:center">Results are displayed as provided by the institute. Please verify student consent before public publication.</p>
- </div>
-</section>
-<section id="admission">
- <div class="wrap"><div class="section-head"><div class="kicker">Admissions & Enquiry</div><h2>Take the next step in learning</h2><p>Share your details and the institute can contact you about suitable classes and batches.</p></div>
-  <div class="formbox">
-   <form id="enquiryForm">
-    <label>Student Name<input name="student" required placeholder="Enter student name"></label>
-    <label>Parent Name<input name="parent" placeholder="Enter parent name"></label>
-    <label>Contact Number<input name="phone" required type="tel" pattern="[0-9+\-\s]{10,15}" placeholder="Mobile number"></label>
-    <label>Class<select name="class" required><option value="">Select class</option><option>1st–5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option><option>11th</option><option>12th</option></select></label>
-    <label>Board<select name="board"><option value="">Select board</option><option>CBSE</option><option>MP Board</option><option>Other</option></select></label>
-    <label>Subject<input name="subject" placeholder="e.g. Maths, Physics, All Subjects"></label>
-    <label class="full">Message<textarea name="message" placeholder="Any question or preferred batch timing?"></textarea></label>
-    <div class="full"><button class="btn" type="submit">Send Enquiry on WhatsApp</button><p class="hint">This form opens WhatsApp with your enquiry details. It does not store data on this website.</p></div>
-   </form>
-  </div>
- </div>
-</section>
-<section class="portal" id="student">
- <div class="wrap"><div class="section-head"><div class="kicker">For Enrolled Students</div><h2>Student Notes Portal</h2><p>Study material is shared only with students whose fee status has been verified by the administrator.</p></div>
-  <div class="portal-box">
-   <div><h3>Access your study material</h3><p>Use the Google account authorised by M.S. Classes. Paid notes are stored in restricted Google Drive folders and are not publicly accessible.</p><a class="btn" href="mailto:msclasses@example.com?subject=Student%20Notes%20Access%20Request">Request Notes Access</a><p class="notice">Replace the sample email with the institute's actual email before publishing.</p></div>
-   <div class="card" style="background:#f7faff"><div class="icon">🔐</div><h3>How access works</h3><ol style="padding-left:19px;color:var(--muted);font-size:14px"><li>Student shares their Gmail ID.</li><li>Administrator verifies fee payment manually.</li><li>Approved Gmail ID is added to the relevant restricted Drive folder.</li><li>Access can be revoked when eligibility ends.</li></ol><p class="hint">Google Sites itself does not provide individual student passwords or automatic fee verification.</p></div>
-  </div>
- </div>
-</section>
-<section id="contact">
- <div class="wrap split">
-  <div><div class="kicker">Contact Us</div><h2 style="color:var(--navy);font-size:36px;line-height:1.2">We’re here to help you learn better.</h2><p style="color:var(--muted)">For course details, admissions and batch enquiries, contact M.S. Classes.</p>
-   <p><b>📍 Address</b><br>149/A, Adarsh Nagar, Jabalpur, Madhya Pradesh, India</p>
-   <p><b>📞 Phone / WhatsApp</b><br><a href="tel:8319453431">8319453431</a></p>
-   <a class="btn" href="https://wa.me/918319453431?text=Hello%20M.S.%20Classes%2C%20I%20want%20to%20know%20about%20admissions." target="_blank" rel="noopener">Chat on WhatsApp</a>
-  </div>
-  <div class="card"><div class="icon">📍</div><h3>Find M.S. Classes</h3><p>Adarsh Nagar, Jabalpur, Madhya Pradesh</p><a class="btn light" href="https://www.google.com/maps/search/?api=1&query=149%2FA%20Adarsh%20Nagar%20Jabalpur%20Madhya%20Pradesh" target="_blank" rel="noopener">Open in Google Maps</a><p class="notice">Confirm the exact map pin before publishing or sharing.</p></div>
- </div>
-</section>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Learn • Practice • Achieve</div>
+        <h1>Build Strong Concepts.<br><span style="color:var(--gold)">Create Your Future.</span></h1>
+        <p>Focused coaching, personal attention and regular practice to help every student learn with confidence.</p>
+        <div class="actions">
+          <a class="btn primary" href="#courses">Explore Courses</a>
+          <a class="btn outline" href="https://wa.me/918319453431?text=Hello%20M.S.%20Classes%2C%20I%20want%20to%20know%20about%20admissions." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>M.S. Classes</h3>
+        <p><strong>Classes 1st–10th</strong><br>All subjects</p>
+        <p><strong>Classes 11th–12th</strong><br>Physics, Mathematics & Applied Mathematics</p>
+        <p>📍 Adarsh Nagar, Jabalpur, Madhya Pradesh</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">About us</div><h2>A supportive place to learn and improve</h2><p>At M.S. Classes, we focus on clear explanations, consistent practice and individual guidance so students can progress step by step.</p></div>
+      <div class="cards">
+        <article class="card"><div class="symbol">01</div><h3>Concept Clarity</h3><p>Understand the fundamentals instead of relying only on memorisation.</p></article>
+        <article class="card"><div class="symbol">02</div><h3>Regular Practice</h3><p>Practice sheets and revision help students strengthen what they learn.</p></article>
+        <article class="card"><div class="symbol">03</div><h3>Personal Attention</h3><p>Guidance and doubt support to help students move forward with confidence.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="courses">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our courses</div><h2>Learning support for every stage</h2><p>Choose the right academic support for your class and subject.</p></div>
+      <div class="course-grid">
+        <div class="course"><h3>Classes 1st–10th</h3><p>All subjects with focus on school learning, practice and exam preparation.</p><span class="tag">All Subjects</span><span class="tag">Regular Practice</span></div>
+        <div class="course"><h3>Classes 11th–12th</h3><p>Focused subject coaching for senior-secondary students.</p><span class="tag">Physics</span><span class="tag">Mathematics</span><span class="tag">Applied Mathematics</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Why choose us</div><h2>Small steps. Strong foundations.</h2><p>A structured learning environment designed around students' academic needs.</p></div>
+      <div class="cards">
+        <article class="card"><div class="symbol">✓</div><h3>Printed Notes</h3><p>Useful study material to support classroom learning.</p></article>
+        <article class="card"><div class="symbol">✓</div><h3>Daily Practice Sheets</h3><p>Build accuracy and confidence through consistent practice.</p></article>
+        <article class="card"><div class="symbol">✓</div><h3>Doubt Support</h3><p>Online and offline doubt support to help students stay on track.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="portal">
+    <div class="wrap">
+      <div class="portal">
+        <div>
+          <div class="eyebrow">Student resources</div>
+          <h2>Student Portal & Paid Notes</h2>
+          <p>Students can request access to paid notes. Access is activated manually after fee verification.</p>
+          <p>Keep your registered Gmail ID and payment details ready when requesting access.</p>
+        </div>
+        <div class="portal-box">
+          <h3 style="margin:0;color:var(--navy)">Request Notes Access</h3>
+          <form id="accessForm">
+            <label for="student">Student name</label><input id="student" required placeholder="Enter your full name">
+            <label for="gmail">Registered Gmail ID</label><input id="gmail" type="email" required placeholder="name@gmail.com">
+            <label for="className">Class</label>
+            <select id="className" required><option value="">Select class</option>
+              <option>1st–5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option><option>11th</option><option>12th</option>
+            </select>
+            <label for="notes">Notes / course required</label><input id="notes" required placeholder="e.g. Class 10 Maths">
+            <button class="btn" type="submit">Send Access Request on WhatsApp</button>
+          </form>
+          <p class="small">This form opens WhatsApp with your request. Do not enter passwords or OTPs.</p>
+        </div>
+      </div>
+      <p class="notice" style="margin-top:18px"><strong>Important:</strong> This website currently collects access requests only. It does not yet provide secure Gmail sign-in or automatically unlock files. A secure student login and protected notes library must be connected before publishing paid PDFs.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Let's plan your learning journey</h2><p>Contact M.S. Classes for course details and admission enquiries.</p></div>
+      <div class="contact-grid">
+        <div class="contact-panel"><h3 style="margin-top:0;color:var(--navy)">Contact details</h3><p>📍 149/A, Adarsh Nagar, Jabalpur, Madhya Pradesh</p><p>📞 <a href="tel:+918319453431">8319453431</a></p><p>💬 <a href="https://wa.me/918319453431" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
+        <div class="contact-panel"><h3 style="margin-top:0;color:var(--navy)">Send an enquiry</h3><p>Tell us which class and subject you need help with. We will guide you about the available batch.</p><a class="btn primary" style="background:var(--navy);color:white" href="https://wa.me/918319453431?text=Hello%20M.S.%20Classes%2C%20I%20would%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener">Message M.S. Classes</a></div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>
- <div class="wrap"><div class="footgrid">
-  <div><div class="brand" style="color:white"><span class="logo" style="background:white;color:var(--navy)">MS</span><span>M.S. CLASSES<small style="color:#b8c8da">LEARN • PRACTICE • ACHIEVE</small></span></div><p>Quality education, personal attention and regular practice in Adarsh Nagar, Jabalpur.</p></div>
-  <div><h3>Quick Links</h3><p><a href="#courses">Courses</a></p><p><a href="#results">Results</a></p><p><a href="#admission">Admission Enquiry</a></p><p><a href="#student">Student Portal</a></p></div>
-  <div><h3>Contact</h3><p>149/A, Adarsh Nagar, Jabalpur, Madhya Pradesh</p><p>8319453431</p><p><a href="https://wa.me/918319453431">WhatsApp M.S. Classes</a></p></div>
- </div><div class="copyright">© <span id="year"></span> M.S. Classes. All rights reserved.</div></div>
-</footer>
-<a class="wa" href="https://wa.me/918319453431?text=Hello%20M.S.%20Classes%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp ↗</a>
+<footer><div class="wrap">© <span id="year"></span> M.S. Classes • Adarsh Nagar, Jabalpur • Learn with Confidence</div></footer>
+<a class="wa" href="https://wa.me/918319453431" target="_blank" rel="noopener">WhatsApp</a>
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('enquiryForm').addEventListener('submit',function(e){
- e.preventDefault();const d=new FormData(this);
- const msg=`Admission Enquiry - M.S. Classes%0AStudent: ${encodeURIComponent(d.get('student'))}%0AParent: ${encodeURIComponent(d.get('parent'))}%0APhone: ${encodeURIComponent(d.get('phone'))}%0AClass: ${encodeURIComponent(d.get('class'))}%0ABoard: ${encodeURIComponent(d.get('board'))}%0ASubject: ${encodeURIComponent(d.get('subject'))}%0AMessage: ${encodeURIComponent(d.get('message'))}`;
- window.open('https://wa.me/918319453431?text='+msg,'_blank');
-});
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('accessForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name=document.getElementById('student').value.trim();
+    const gmail=document.getElementById('gmail').value.trim();
+    const cls=document.getElementById('className').value;
+    const notes=document.getElementById('notes').value.trim();
+    const msg=`Hello M.S. Classes, I want to request paid notes access.%0AStudent: ${encodeURIComponent(name)}%0AGmail: ${encodeURIComponent(gmail)}%0AClass: ${encodeURIComponent(cls)}%0ANotes required: ${encodeURIComponent(notes)}%0APlease share the fee verification process.`;
+    window.open('https://wa.me/918319453431?text='+msg,'_blank','noopener');
+  });
 </script>
 </body>
 </html>

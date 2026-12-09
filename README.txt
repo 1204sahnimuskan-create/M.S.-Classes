@@ -1,28 +1,22 @@
-M.S. CLASSES WEBSITE — QUICK START
+M.S. Classes — replacement website
+
+Files:
+- index.html: complete responsive website. Upload this to the ROOT of your existing GitHub Pages repository.
+- README.txt: these instructions.
+
+How to replace the current website:
+1. Open your GitHub repository.
+2. Open index.html and choose the pencil (Edit) icon.
+3. Select all old content, replace it with the complete contents of the new index.html file, then Commit changes.
+   OR delete the old index.html and upload this new index.html to the repository root.
+4. Wait 1–3 minutes, then refresh the GitHub Pages website.
 
 Included:
-- index.html: responsive multi-section coaching website
-- Navy blue + white design
-- Courses, results, enquiry form, WhatsApp contact, student portal information
-- No paid hosting required if deployed on a free static hosting service
+- Navy blue + white responsive design
+- Home, About, Courses, Features, Student Portal request section, Contact
+- Courses: Classes 1st–10th all subjects; Classes 11th–12th Physics, Mathematics and Applied Mathematics
+- WhatsApp enquiry links and paid-notes access request form
+- No old student result/marks section
 
-IMPORTANT BEFORE PUBLISHING:
-1. Check the phone number and address in index.html.
-2. Replace msclasses@example.com with the institute's real email address.
-3. Confirm that the listed student results may be published.
-4. The enquiry form opens WhatsApp; it does not save submissions to a database.
-5. The Student Portal section is an access-request/instructions page, NOT a login system.
-   Keep paid notes in Google Drive folders set to Restricted and add only fee-verified
-   student Gmail addresses as Viewer. Never use public link sharing for paid notes.
-
-FREE PUBLISHING OPTION:
-Use GitHub Pages:
-1. Create/sign in to a GitHub account.
-2. Create a public repository named ms-classes-website.
-3. Upload index.html to the repository root.
-4. Open Settings > Pages.
-5. Under Build and deployment, choose Deploy from a branch.
-6. Select main branch and /(root), then Save.
-7. Wait for the published URL shown in Settings > Pages.
-
-You can also use Netlify Drop by uploading the unzipped website folder.
+Important student portal note:
+The portal currently sends an access request to WhatsApp for manual fee verification. It does NOT yet authenticate Gmail users or securely protect paid PDFs. Do not upload paid notes publicly until secure authentication and file access controls are configured.
